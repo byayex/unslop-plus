@@ -1,6 +1,6 @@
 # Independent review
 
-Sources: a reviewer that the designer cannot overrule comes from [superdesign] and [samber], and reading the result "as if seeing it for the first time" comes from [samber]. The name swap question is unslop's own template check [unslop]. The when, the how and the seven questions in the brief are [added]. See [CREDITS.md](../CREDITS.md).
+Sources: a reviewer that the designer cannot overrule comes from [superdesign] and [samber], and reading the result "as if seeing it for the first time" comes from [samber]. The name swap question is unslop's own template check [unslop]. Question 8, on identity lost against the original, is [added], see [identity.md](identity.md). The when, the how and the seven questions in the brief are [added]. See [CREDITS.md](../CREDITS.md).
 
 The model that made the screen is the worst judge of whether it still looks like a template, because it remembers what it meant. Before the report, get a second look from someone who only sees the result.
 
@@ -47,6 +47,10 @@ screenshot. Be specific: name the element and where it is.
    right order for what the product is for?
 7. States and access. From the checks: any contrast failures, missing focus
    styles or motion without a reduced motion fallback?
+8. Identity. If you have the original screenshot: what made the original
+   recognizable, and is it still there? Did the redesign trade character
+   for tidiness? Name each device that was lost and say whether it should
+   come back, and in which form.
 
 Then list at most five fixes, most important first, each with the exact
 element and the exact change. Do not suggest new features or new content.
@@ -55,7 +59,7 @@ element and the exact change. Do not suggest new features or new content.
 ## After
 
 - Fix what the review found, as long as it follows the direction and the rules in SKILL.md. If the reviewer suggests something that breaks a rule, keep the rule.
-- Put the reviewer's answers to questions 1 and 5 in the report, with what you changed because of them.
+- Put the reviewer's answers to questions 1, 5 and 8 in the report, with what you changed because of them.
 
 ---
 

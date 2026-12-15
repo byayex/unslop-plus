@@ -9,6 +9,7 @@ An agent skill that turns vibecoded, AI looking UI into a designed interface wit
 - **`references/signs-extra.md`**, more signs, including the fresh template looks a cleaned up screen drifts into and unslop's own template look.
 - **`references/states.md`**, rules for loading, empty and error states, focus, targets, contrast, reduced motion and dark mode.
 - **`references/review.md`**, an independent review by a fresh subagent before the report.
+- **`references/identity.md`**, an identity check before the passes: list what the site is recognized by, and restrain those devices instead of removing them.
 - **`references/design-file.md`**, which keeps the direction in `unslop/DESIGN.md` so every screen of a product follows the same decisions.
 
 ## Install

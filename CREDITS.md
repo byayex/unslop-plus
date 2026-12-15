@@ -38,6 +38,7 @@ Rules tagged `[added]` come from none of the sources above. They were written fo
   - the `HOT` badge
   - every regex and threshold in every rule, whatever the sign's source
 - **In `scripts/contrast.mjs`**: rendering the page, compositing translucent backgrounds, and listing text over images as unmeasured.
+- **The identity check**, `references/identity.md`, with its step in `SKILL.md`, question 8 in the review brief, the Identity section of the design file, the over-cleaned sign and a checklist item. It comes from a real run where a polish pass removed a site's grid, numbering and mono voice, and a blind review ranked the result the most polished but the most anonymous.
 - **In `SKILL.md`**: putting the detect counts before and after and the reviewer's answers into the report, the reduced motion line in the Motion pass, and the note that the scripts do not count toward the render limit.
 
 ## Changes made to Damir's files
@@ -56,5 +57,5 @@ Rules tagged `[added]` come from none of the sources above. They were written fo
 - `references/signs.md`: every sign tagged `[unslop]`, and a source line under the title. The signs themselves are unchanged.
 - `references/tokens.md`, `visuals.md`, `effects.md`, `refs.md`, `rtl.md`, `cjk.md`: one source line under the title, and the link definition for `[unslop]` at the end. Nothing else changed.
 - In `SKILL.md`, every line of Damir's is tagged `[unslop]`, and lines that mix his text with additions carry a tag after each part.
-- New files: `CREDITS.md`, `README.md`, `.gitignore`, `references/signs-extra.md`, `references/states.md`, `references/review.md`, `references/design-file.md`, `scripts/detect.mjs`, `scripts/contrast.mjs`.
+- New files: `CREDITS.md`, `README.md`, `.gitignore`, `references/identity.md`, `references/signs-extra.md`, `references/states.md`, `references/review.md`, `references/design-file.md`, `scripts/detect.mjs`, `scripts/contrast.mjs`.
 - Unchanged: `LICENSE`, `agents/openai.yaml`, the reference images, `scripts/snapshot.mjs`, `scripts/story.mjs`, `scripts/story-path.mjs`.

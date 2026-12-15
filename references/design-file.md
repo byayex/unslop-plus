@@ -1,6 +1,6 @@
 # The design file
 
-Sources: keeping the design context in a file that every later run reads comes from [impeccable] (PRODUCT.md and DESIGN.md) and [samber] (DESIGN.md). The five direction lines are [unslop]. The location, the timing and the template below are [added]. See [CREDITS.md](../CREDITS.md).
+Sources: keeping the design context in a file that every later run reads comes from [impeccable] (PRODUCT.md and DESIGN.md) and [samber] (DESIGN.md). The five direction lines are [unslop]. The location, the timing and the template below are [added], including the Identity section from the [identity check](identity.md). See [CREDITS.md](../CREDITS.md).
 
 A direction that lives only in one conversation is lost by the next screen, and the second screen gets a direction of its own. Keep it in the project instead, so every run on the same product starts from the same decisions.
 
@@ -29,6 +29,9 @@ Kept by unslop. Read before changing any screen.
 - World: <the place or material it belongs to>
 - Moments: <where rich color and craft go>
 - Signature: <the one detail only this product has>
+
+## Identity
+- <a device the site is recognized by>: <keep | restrain to ... | remove>, <where it lives>
 
 ## Tokens
 - Neutral ramp: <name or base values, light and dark>

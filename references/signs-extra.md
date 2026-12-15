@@ -54,6 +54,7 @@ Cleaned up screens drift toward a new default when nobody decides. These are wha
 - Broadsheet look, hairlines everywhere, zero radius, serif headlines, on a product that is not editorial → radius and type from the character [anthropic]
 - SaaS kit, every card the same radius with the same grey shadow and the same padding → varied sizes and a clear lead element [anthropic]
 - Bento grid of equal rounded tiles, each with an icon, a title and one line → fewer things, one of them leading [unslop]
+- Over-cleaned: one sans, no texture, no numbers, grey hairlines everywhere, after a cleanup removed the devices the site was known by. Tidy and anonymous → bring the devices back in their restrained form, see [identity.md](identity.md) [added]
 
 ## unslop's own template look [added]
 
