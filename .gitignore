@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+unslop/
+unslop-story/
+*.mp4
